@@ -38,7 +38,9 @@ This project presents car sales data in a dashboard format to help users review 
 
 ## Interactive Dashboard
 
-**Tableau Public:** Add the published Tableau Public dashboard URL here once the workbook is published.
+Explore the live dashboard on Tableau Public:
+
+[**View the Interactive Car Sales Dashboard**](https://public.tableau.com/app/profile/muhammad.bin.asim4630/viz/CarSalesDashboard_17980050888310/Dashboard1)
 
 ## Project Purpose
 
