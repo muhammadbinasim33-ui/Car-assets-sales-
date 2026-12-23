@@ -2,6 +2,10 @@
 
 An interactive Business Intelligence dashboard designed to explore car sales performance, monitor key performance indicators, and communicate sales trends through visual analytics.
 
+## Dashboard Preview
+
+![Car Sales Performance Dashboard](car-sales-dashboard.png)
+
 ## Project Overview
 
 This project presents car sales data in a dashboard format to help users review overall sales performance and compare results across time periods, vehicle attributes, dealer regions, and companies.
@@ -31,14 +35,6 @@ This project presents car sales data in a dashboard format to help users review 
 - Data Visualization
 - Sales Performance Analysis
 - KPI Reporting
-
-## Dashboard Preview
-
-Add the dashboard screenshot to this repository (for example, `assets/car-sales-dashboard.png`) and update this section with:
-
-```markdown
-![Car Sales Performance Dashboard](assets/car-sales-dashboard.png)
-```
 
 ## Interactive Dashboard
 
